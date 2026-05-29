@@ -1,4 +1,5 @@
-### `blocked_by`
+## Quick Action
+### 1. `blocked_by`
 Epic, Incident, Issue, Merge request 에 의해서 차단할 수 있는 기능
 
 기본적으로 `GitLab`의 `MR`은 pre-fix가 `!` 로 시작하는 번호형태로 되어 있습니다. (e.g. !123) 
@@ -13,7 +14,7 @@ e.g.)
 e.g.)
 `/blocks #123` or `/blocks !123`
 
-### `draft`
+### 2. `draft`
 `Merge Request` 를 `draft` 형태로 만든다.
 
 e.g.) `/draft`
