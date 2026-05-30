@@ -3,6 +3,7 @@
 GitLab Quick Action 은 [여기](https://docs.gitlab.com/user/project/quick_actions/) 에서 자세하게 확인이 가능합니다. 우리는 `Epic`, `Issue`, `Task` 등을 활용하고 있지 않아 `Merge Request` 에서 활용되는 것 중에서도 사용이 가능할 것으로 보여지는 `Quick Action`만 정리하였습니다. 
 
 ## Autocomplete characters
+`Autocomplete`를 알아 둬야 할 것은 `Merge Request` 작성시에 편리하게 사용할 수 있기 때문입니다.
 
 |Character | Autocompletes | Relevant matches shown |
 |-- | -- | -- |
@@ -17,8 +18,40 @@ GitLab Quick Action 은 [여기](https://docs.gitlab.com/user/project/quick_acti
 |/ | Quick actions | 100 |
 |`*iteration:` | Iterations | 5 |
 
+## Parameters
+대부분의 `quick actions` 들은 파라메터(Parameter)를 필요로 합니다. 예를 들어 `/assign` `quick action`은 사용자명(`username`)을 필요로 합니다. GitLab에서는 [Autocomplete-characters](#Autocomplete-characters)을 사용하면 빠르게 파라메터를 삽입할 수 있게됩니다.
+
+그런데 직접 파라미터를 입력하는 경우에는 아래 열거하는 경우를 제외하고 반드시 `"`으로 감싸서 입력해야 합니다.
+- ASCII letters
+- Numbers (0-9)
+- Underscore(`_`), hyphen(`-`), question mark(`?`), dot(`.`), ampersand(`&`) or at(`@`)
+
 ## Quick Actions
-### 1. `blocked_by`
+
+### 1. `assign` 
+`MR`의 `assignee`를 한 명 또는 여러명을 지정할 수 있습니다.
+
+```txt
+/assign @453111
+```
+
+```txt
+/assign @453111 @453112
+```
+
+마지막으로 `MR`을 작성하는 당사자를 `asignee`로 지정하려면 아래와 같이 하면 된다.
+
+```txt
+/assign me
+```
+
+### 2. `assign_reviewer` 
+
+
+
+### 3. `award` 
+
+### 4. `blocked_by`
 Epic, Incident, Issue, Merge request 에 의해서 차단할 수 있는 기능
 
 기본적으로 `GitLab`의 `MR`은 pre-fix가 `!` 로 시작하는 번호형태로 되어 있습니다. (e.g. !123) 
@@ -30,7 +63,7 @@ e.g.)
 /blocked_by !123` or `/blocked_by group/project!123
 ```
 
-### 2. `blocks`
+### 5. `blocks`
 해당 item(Epic, Incident, Issude, Merge Request) 등을 차단 할 수 있음
 
 e.g.)
@@ -38,9 +71,8 @@ e.g.)
 ```txt
 /blocks !123
 ```
- 
 
-### 3. `draft`
+### 6. `draft`
 `Merge Request` 를 `draft` 형태로 만든다.
 
 e.g.) 
@@ -48,7 +80,7 @@ e.g.)
 /draft
 ```
 
-### 4. `label`
+### 7. `label`
 라벨을 추가한다. 라벨은 `~`으로 시작하도록 한다. 물론 Label은 `~`없이 쓸 수는 있지만 라벨을 추가할 때 혼용해서 사용할 순 없다
 
 e.g.) 
@@ -66,22 +98,27 @@ e.g.)
 ```
 이렇게 `~`이 있는 것과 없는 것을 혼용해서 명기할 수 없다.
 
-### 5. `reassign`
+### 8. `reassign`
+MR의 `assignee` 를 변경할 수 있습니다.
 
-### 6. `reassign_reviewer`
+### 9. `reassign_reviewer`
 
-### 7. `relabel`
+### 10. `relabel`
 
-### 8. `run_pipeline`
+### 11. `run_pipeline`
 
-### 9. `shrug`
+### 12. `shrug`
 `¯\_(ツ)_/¯`을 comment 로 삽입합니다.
 
-### 10. `tableflip`
+### 13. `tableflip`
 `(╯°□°)╯︵ ┻━┻` 를 comment를 추가
  
-### 11. `target_branch`
+### 14. `target_branch`
 `MR`의 대상 `branch`를 지정할 수 있습니다.
+
+### 15. `unassign`
+
+### 16. `unassign_reviewer`
 
 e.g.)
 `/target_branch main`
