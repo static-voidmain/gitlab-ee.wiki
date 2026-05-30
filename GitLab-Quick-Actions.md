@@ -68,7 +68,7 @@ GitLab Quick Action 은 [여기](https://docs.gitlab.com/user/project/quick_acti
 - 사용자 이름을 공백으로 구분하면 한 번의 명령으로 여러 사용자를 지정할 수 있습니다.
 - `/reviewer`는 이 명령어의 별칭이기도 합니다.
 - 검토자를 교체하려면 다음을 사용하세요 [/reassign_reviewer](#reassign_reviewer).
-- 리뷰어를 삭제하려면 를 사용하세요 [/unassign_reviewer](#16.-unassign_reviewer).
+- 리뷰어를 삭제하려면 를 사용하세요 [/unassign_reviewer](#16-unassign_reviewer).
 - 더 자세한 내용은 다음을 참조하세요 [/request_review](#request_review).
 
 ### 3. `blocked_by`
