@@ -119,11 +119,13 @@ e.g.)
 이렇게 `~`이 있는 것과 없는 것을 혼용해서 명기할 수 없다.
 
 ### 7. `reassign`
-MR의 `assignee` 를 변경할 수 있습니다.
+`MR`의 `assignee` 를 변경할 수 있습니다. 사용법은 [1. `assign`](#1-assign)과 동일합니다.
 
 ### 8. `reassign_reviewer`
+`MR`의 `reassign_reviewer` 를 변경할 수 있습니다. 사용법은 [2. `reassign_reviewer`](#2-reassign_reviewer) 또는 [10. `request_reviewer`](#10-request_reviewer) 과 동일합니다.
 
 ### 9. `relabel`
+`MR`의 `label`을 변경할 수 있습니다. 사용법은 [6. `label`](#6-label)과 동일합니다.
 
 ### 10. `requeste_reviewer`
 
