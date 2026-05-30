@@ -39,19 +39,39 @@ GitLab Quick Action 은 [여기](https://docs.gitlab.com/user/project/quick_acti
 /assign @453111 @453112
 ```
 
-마지막으로 `MR`을 작성하는 당사자를 `asignee`로 지정하려면 아래와 같이 하면 된다.
+마지막으로 `MR`을 작성하는 당사자를 `asignee`로 지정하려면 아래와 같이 하면 됩니다.
 
 ```txt
 /assign me
 ```
 
 ### 2. `assign_reviewer` 
+한명 또는 여러명의 `reviewer`를 지정하거나 지정된 `reviewer`에게 `review`를 요청합니다.
 
+```txt
+/assign_reviewer @453111
+```
 
+```txt
+/assign_reviewer @453111 @453112
+```
 
-### 3. `award` 
+마지막으로 `MR`을 작성하는 당사자를 `assign_reviewer`로 지정하려면 아래와 같이 하면 됩니다.
 
-### 4. `blocked_by`
+```txt
+/assign_reviewer me
+```
+
+#### 추가상세
+- 해당 사용자가 reviewer가 아닌 경우 reviewer 로 지정해야 합니다.
+- 이미 reviewer인 사용자에게 새 리뷰 작성을 요청합니다(리뷰 상태를 초기화하고 알림을 보냅니다).
+- 사용자 이름을 공백으로 구분하면 한 번의 명령으로 여러 사용자를 지정할 수 있습니다.
+- `/reviewer`는 이 명령어의 별칭이기도 합니다.
+- 검토자를 교체하려면 다음을 사용하세요 [/reassign_reviewer](#reassign_reviewer).
+- 리뷰어를 삭제하려면 를 사용하세요 [/unassign_reviewer](#16.-unassign_reviewer).
+- 더 자세한 내용은 다음을 참조하세요 [/request_review](#request_review).
+
+### 3. `blocked_by`
 Epic, Incident, Issue, Merge request 에 의해서 차단할 수 있는 기능
 
 기본적으로 `GitLab`의 `MR`은 pre-fix가 `!` 로 시작하는 번호형태로 되어 있습니다. (e.g. !123) 
@@ -63,7 +83,7 @@ e.g.)
 /blocked_by !123` or `/blocked_by group/project!123
 ```
 
-### 5. `blocks`
+### 4. `blocks`
 해당 item(Epic, Incident, Issude, Merge Request) 등을 차단 할 수 있음
 
 e.g.)
@@ -72,7 +92,7 @@ e.g.)
 /blocks !123
 ```
 
-### 6. `draft`
+### 5. `draft`
 `Merge Request` 를 `draft` 형태로 만든다.
 
 e.g.) 
@@ -80,7 +100,7 @@ e.g.)
 /draft
 ```
 
-### 7. `label`
+### 6. `label`
 라벨을 추가한다. 라벨은 `~`으로 시작하도록 한다. 물론 Label은 `~`없이 쓸 수는 있지만 라벨을 추가할 때 혼용해서 사용할 순 없다
 
 e.g.) 
@@ -98,12 +118,14 @@ e.g.)
 ```
 이렇게 `~`이 있는 것과 없는 것을 혼용해서 명기할 수 없다.
 
-### 8. `reassign`
+### 7. `reassign`
 MR의 `assignee` 를 변경할 수 있습니다.
 
-### 9. `reassign_reviewer`
+### 8. `reassign_reviewer`
 
-### 10. `relabel`
+### 9. `relabel`
+
+### 10. `requeste_reviewer`
 
 ### 11. `run_pipeline`
 
