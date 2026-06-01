@@ -152,21 +152,53 @@ e.g.)
 ### 12. `shrug`
 `¯\_(ツ)_/¯`을 comment 로 삽입합니다.
 
+e.g.)
+```txt
+/shrug
+```
+
 ### 13. `tableflip`
-`(╯°□°)╯︵ ┻━┻` 를 comment를 추가
+`(╯°□°)╯︵ ┻━┻` 를 comment를 삽입합니다.
  
+e.g.)
+```txt
+/tableflip
+```
+
 ### 14. `target_branch`
 `MR`의 대상 `branch`를 지정할 수 있습니다.
+ 
+e.g.)
+```txt
+/target_branch main
+```
 
 ### 15. `unassign`
-
-### 16. `unassign_reviewer`
+담당자를 제거합니다. 그룹으로 `asignee`를 지정하였지만 그 중 특정 사용자를 제하고 싶을 때 사용 가능합니다.
 
 e.g.)
-`/target_branch main`
+```txt
+# `group-user` has serveral users.
+# @1234 @1235 @1237 @1236
+
+/assign @group-user
+/unassign @1237
+```
+
+### 16. `unassign_reviewer`
+리뷰어를 제거합니다. 그룹으로 `reviewer`를 지정하였지만 그 중 특정 사용자를 제하고 싶을 때 사용 가능합니다.
+
+e.g.)
+```txt
+# `group-user` has serveral users.
+# @1234 @1235 @1237 @1236
+
+/assign_reviewer @group-user
+/unassign_reviewer @1237
+```
 
 ## 2. `Commit comments`
-`commit`을 할 때 메세지로 `quick action` 으로 `tag`와 `message`를 암길 수 있습니다.
+`commit`을 할 때 메세지로 `quick action` 으로 `tag`와 `message`를 남길 수 있습니다.
 
 e.g.)
 ```txt
