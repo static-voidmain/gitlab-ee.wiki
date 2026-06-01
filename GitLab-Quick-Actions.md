@@ -128,8 +128,26 @@ e.g.)
 `MR`의 `label`을 변경할 수 있습니다. 사용법은 [6. `label`](#6-label)과 동일합니다.
 
 ### 10. `requeste_reviewer`
+`MR`에서 `reviewer`를 지정합니다. 사용법은 [2. `assign_reviewer`](#2-assign_reviewer)을 참고합니다. `requeset_reviewer`는 `assign_reviewer`의 `alias` 명기되어 있습니다.
 
 ### 11. `run_pipeline`
+`MR` 에서 `pipeline` 을 구동합니다. 
+
+e.g.)
+```txt
+/run_pipeline
+```
+
+#### 추가상세
+- `pipeline`은 비동기로 실행되고 바로 다음의 명령을 실행합니다.
+- `MR`을 위하여 pipeline 생성 권한이 필요합니다.
+- 다음 `Quick actions`와 결합하여 사용가능합니다. 예를들어 `pipeline` 동작후에 자동으로 merge 하게 하려면 아래와 같이 작성하면 됩니다.
+
+e.g.)
+```txt
+/run_pipeline
+/merge
+```
 
 ### 12. `shrug`
 `¯\_(ツ)_/¯`을 comment 로 삽입합니다.
